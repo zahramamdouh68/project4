@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>main page</title>
+        <link rel="stylesheet" href="css/all.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css.map">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <!-- Header -->
+        <header>
+            <div class="container">
+                <div class="header-content">
+                    <img src="images/logo.png" alt="#" class="logo">
+                    <nav>
+                        <ul id="link" class="myname">
+                            <li><a href="#" id="user" style="display: none;"></a></li>
+                        </ul>
+                        <!-- أيقونة السلة -->
+                        <div class="cart-icon" id="cart-icon" style="display:none;">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span id="cart-count">0</span>
+                        </div>
+
+                        <!--  قائمة السلة -->
+                        <div class="cart-dropdown" id="cart-dropdown" style="display:none;">
+                            <div id="cart-items"></div>
+                            <a href="cart.html" class="view-all">View All Products</a>
+                        </div>
+
+                        <!--  قالب المنتج -->
+                        <template id="cart-item-template">
+                            <div class="cart-item">
+                                <div class="cart-item-info">
+                                    <strong class="item-name"></strong>
+                                    <p class="item-price"></p>
+                                </div>
+                                <div class="cart-item-controls">
+                                    <button class="qty-btn minus">−</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn plus">+</button>
+                                </div>
+                            </div>
+                        </template>
+
+                        <ul id="link">
+                            <li><a href="Login.html" class="btn-outline btn1"  >Login</a></li>
+                            <li><a href="Register.html" class="btn-outline btn2">Register</a></li>
+                            <BUtton class="btn-outline btn3" style="display: none">Log out</BUtton>
+                        </ul>
+                    </nav>
+                </div> 
+            </div>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="container search-bar">
+                <select>
+                    <option>Search by Category</option>
+                    <option>Search by Name</option>
+                </select>
+                <input type="text" placeholder="Search...">
+                <button class="btn btn4">Search</button>
+            </div>
+        </section>
+
+        <!-- places Section -->
+        <section class="places">
+            <div class="container places-grid">
+                <div class="card" data-id="1">
+                    <img src="images/p1.jpg" alt="Golden Watch">
+                    <h3>Rose</h3>
+                    <p>Category: Romantic Flower</p>
+                    <p>Price: $20</p>
+                    <div class="card-actions">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <button class="btn">Add to Bouquet</button>
+                    </div>
+                </div>
+                <div class="card" data-id="2">
+                    <img src="images/p2.jpg" alt="Golden Watch">
+                    <h3>Tulip</h3>
+                    <p>Category:Spring Flower</p>
+                    <p class="money">Price: $15</p>
+                    <div class="card-actions">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <button class="btn">Add to Bouquet</button>
+                    </div>
+                </div>
+                <div class="card" data-id="3">
+                    <img src="images/p3.jpg" alt="Golden Watch">
+                    <h3>Spring Flower</h3>
+                    <p>Category:Summer Flower</p>
+                    <p>Price: $18</p>
+                    <div class="card-actions">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <button class="btn">Add to Bouquet</button>
+                    </div>
+                </div>
+                <div class="card" data-id="4">
+                    <img src="images/p4.jpg" alt="Golden Watch">
+                    <h3>Orchid</h3>
+                    <p>Category:Exotic Flower</p>
+                    <p>Price: $25</p>
+                    <div class="card-actions">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <button class="btn">Add to Bouquet</button>
+                    </div>
+                </div>
+                <div class="card" data-id="5">
+                    <img src="images/p5.jpg" alt="Golden Watch">
+                    <h3>Lily</h3>
+                    <p>Category: Elegant Flower</p>
+                    <p>Price: $22</p>
+                    <div class="card-actions">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <button class="btn">Add to Bouquet</button>
+                    </div>
+                </div>
+                <div class="card" data-id="6">
+                    <img src="images/p6.jpg" alt="Golden Watch">
+                    <h3> Elegant Flower</h3>
+                    <p>Category:Garden Flower</p>
+                    <p>Price: $20</p>
+                    <div class="card-actions">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <button class="btn">Add to Bouquet</button>
+                    </div>
+                </div>
+                <div class="card" data-id="7">
+                    <img src="images/p7.jpg" alt="Golden Watch">
+                    <h3>Lavender</h3>
+                    <p>Category:Lavender</p>
+                    <p>Price: $12</p>
+                    <div class="card-actions">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <button class="btn">Add to Bouquet</button>
+                    </div>
+                </div>
+                <div class="card" data-id="8">
+                    <img src="images/p8.jpg" alt="Golden Watch">
+                    <h3>Camellia</h3>
+                    <p>Category:Classic Flower</p>
+                    <p>Price: $19</p>
+                    <div class="card-actions">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <button class="btn">Add to Bouquet</button>
+                    </div>
+                </div>
+                <div class="card" data-id="9">
+                    <img src="images/p9.jpg" alt="Golden Watch">
+                    <h3>Hydrangea</h3>
+                    <p>Category:Decorative Flower</p>
+                    <p>Price: $17</p>
+                    <div class="card-actions">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <button class="btn">Add to Bouquet</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/all.min.js"></script>
+        <script src="js/script.js"></script>
+
+       
+    </body>
+</html>

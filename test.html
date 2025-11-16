@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test Bouquet</title>
+<style>
+.heart-icon {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.heart-icon.active {
+    color: red;
+}
+.btn {
+    padding: 5px 10px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <span id="user" style="display:none;"></span>
+    <span>Cart: <span id="cart-count">0</span></span>
+</header>
+
+<div class="card">
+    <h3>Rose</h3>
+    <i class="heart-icon">♥</i>
+    <button class="btn">Add to Bouquet</button>
+</div>
+<div class="card">
+    <h3>Tulip</h3>
+    <i class="heart-icon">♥</i>
+    <button class="btn">Add to Bouquet</button>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    // Simulate logged in
+    localStorage.setItem("loggedIn", "true");
+    localStorage.setItem("username", "Zahra Mamdouh");
+
+    const userLink = document.getElementById("user");
+    let firstName = localStorage.getItem("username").split(" ")[0];
+    userLink.innerText = `Hi, ${firstName}`;
+    userLink.style.display = "inline";
+
+    let cartCount = 0;
+    const cartCountEl = document.getElementById("cart-count");
+
+    function updateCartCount() {
+        cartCountEl.innerText = cartCount;
+    }
+
+    const hearts = document.querySelectorAll(".heart-icon");
+    hearts.forEach(h => {
+        h.addEventListener("click", () => {
+            h.classList.toggle("active");
+        });
+    });
+
+    const addBtns = document.querySelectorAll(".card .btn");
+    addBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+            if (btn.innerText === "Add to Bouquet") {
+                btn.innerText = "Remove from Bouquet";
+                cartCount += 1;
+            } else {
+                btn.innerText = "Add to Bouquet";
+                cartCount -= 1;
+            }
+            updateCartCount();
+        });
+    });
+
+    updateCartCount();
+});
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Shopping Cart</title>
+
+  <link rel="stylesheet" href="css/all.css" />
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="mycart-container">
+    <h2 class="mycart-title"> My Shopping Cart</h2>
+
+    <!--  منطقة المنتجات -->
+    <div class="mycart-items" id="mycart-items">
+      <!-- الجافا سكريبت هيضيف العناصر هنا -->
+    </div>
+
+    <!-- إجمالي السعر -->
+    <div class="mycart-total">
+      <p id="mycart-totalPrice">Total Price: $0</p>
+    </div>
+
+    <hr />
+
+    <!--  قسم المفضلة -->
+    <div class="mycart-favorites-section">
+      <h3> My Favorites</h3>
+      <div class="fav-items" id="fav-items">
+        <!-- الجافا سكريبت هيضيف العناصر هنا -->
+      </div>
+    </div>
+  </div>
+
+  <!--  قالب المنتج في السلة -->
+  <template id="mycart-item-template">
+    <div class="mycart-item-card">
+      <img src="" alt="Product Image" class="mycart-img" />
+      <div class="mycart-details">
+        <h4 class="mycart-name"></h4>
+        <p class="mycart-category"></p>
+        <p class="mycart-price"></p>
+        <div class="mycart-controls">
+          <button class="mycart-btn minus">−</button>
+          <span class="mycart-qty">1</span>
+          <button class="mycart-btn plus">+</button>
+        </div>
+      </div>
+      <button class="mycart-remove-btn">Remove from Bouquet</button>
+    </div>
+  </template>
+
+  <!--  قالب المنتج في المفضلة -->
+  <div id="fav-items"></div>
+
+  <template id="fav-item-template">
+    <div class="fav-item-card">
+      <img src="" alt="Favorite Image" class="fav-img" />
+      <div class="fav-details">
+        <h4 class="fav-name"></h4>
+        <p class="fav-category"></p>
+        <i class="fas fa-heart fav-heart"></i>
+      </div>
+    </div>
+  </template>
+
+
+
+
+
+
+
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/all.min.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
